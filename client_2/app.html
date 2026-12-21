@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fake Profile Detector</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+    <header>
+        <h1>Fake Profile Detector</h1>
+        <p>Enter what you can see on an Instagram profile.</p>
+    </header>
+    <main>
+        <form id="profileForm">
+            <label for="username">Username</label>
+            <input id="username" name="username" required maxlength="31" pattern="@?[A-Za-z0-9._]{1,30}"
+                   title="1-30 letters, digits, dots or underscores" autocomplete="off" autocapitalize="none">
+
+            <label for="full_name">Full name <span>(leave empty if none)</span></label>
+            <input id="full_name" name="full_name" maxlength="100" autocomplete="off">
+
+            <label for="bio">Bio <span>(leave empty if none)</span></label>
+            <textarea id="bio" name="bio" maxlength="150" rows="3"></textarea>
+
+            <div class="counts">
+                <div>
+                    <label for="posts">Posts</label>
+                    <input type="number" id="posts" name="posts" min="0" max="2000000000" step="1" required>
+                </div>
+                <div>
+                    <label for="followers">Followers</label>
+                    <input type="number" id="followers" name="followers" min="0" max="2000000000" step="1" required>
+                </div>
+                <div>
+                    <label for="follows">Following</label>
+                    <input type="number" id="follows" name="follows" min="0" max="2000000000" step="1" required>
+                </div>
+            </div>
+
+            <label class="check"><input type="checkbox" name="has_profile_pic"> Has a profile picture</label>
+            <label class="check"><input type="checkbox" name="has_external_url"> Has a link in the profile</label>
+            <label class="check"><input type="checkbox" name="is_private"> Account is private</label>
+
+            <button type="submit" id="predictButton">Check profile</button>
+        </form>
+        <section id="result" aria-live="polite" hidden></section>
+        <p class="note">This is a statistical guess from a small dataset, not proof. It can wrongly flag real people.</p>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

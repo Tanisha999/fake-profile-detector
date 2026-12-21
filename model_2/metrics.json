@@ -1,0 +1,130 @@
+{
+  "selected_model": "logistic regression",
+  "threshold": 0.5,
+  "training_rows": 574,
+  "cross_validation": {
+    "baseline (always one class)": {
+      "accuracy": {
+        "mean": 0.4965,
+        "std": 0.0017
+      },
+      "precision": {
+        "mean": 0.1983,
+        "std": 0.2428
+      },
+      "recall": {
+        "mean": 0.4,
+        "std": 0.4899
+      },
+      "f1": {
+        "mean": 0.2651,
+        "std": 0.3247
+      },
+      "roc_auc": {
+        "mean": 0.5,
+        "std": 0.0
+      }
+    },
+    "logistic regression": {
+      "accuracy": {
+        "mean": 0.9341,
+        "std": 0.0196
+      },
+      "precision": {
+        "mean": 0.9513,
+        "std": 0.0247
+      },
+      "recall": {
+        "mean": 0.9156,
+        "std": 0.0297
+      },
+      "f1": {
+        "mean": 0.9328,
+        "std": 0.0204
+      },
+      "roc_auc": {
+        "mean": 0.9828,
+        "std": 0.0094
+      }
+    },
+    "random forest": {
+      "accuracy": {
+        "mean": 0.9209,
+        "std": 0.0219
+      },
+      "precision": {
+        "mean": 0.9313,
+        "std": 0.0291
+      },
+      "recall": {
+        "mean": 0.9101,
+        "std": 0.0388
+      },
+      "f1": {
+        "mean": 0.9198,
+        "std": 0.0229
+      },
+      "roc_auc": {
+        "mean": 0.9805,
+        "std": 0.0091
+      }
+    },
+    "gradient boosting": {
+      "accuracy": {
+        "mean": 0.922,
+        "std": 0.0202
+      },
+      "precision": {
+        "mean": 0.9264,
+        "std": 0.0297
+      },
+      "recall": {
+        "mean": 0.9185,
+        "std": 0.0401
+      },
+      "f1": {
+        "mean": 0.9215,
+        "std": 0.0211
+      },
+      "roc_auc": {
+        "mean": 0.977,
+        "std": 0.0112
+      }
+    }
+  },
+  "random_forest_with_old_6_features": {
+    "accuracy": {
+      "mean": 0.9122,
+      "std": 0.0226
+    },
+    "precision": {
+      "mean": 0.914,
+      "std": 0.0374
+    },
+    "recall": {
+      "mean": 0.9121,
+      "std": 0.0331
+    },
+    "f1": {
+      "mean": 0.9123,
+      "std": 0.0222
+    },
+    "roc_auc": {
+      "mean": 0.9673,
+      "std": 0.0136
+    }
+  },
+  "test_set": {
+    "rows": 120,
+    "accuracy": 0.9,
+    "precision": 0.875,
+    "recall": 0.9333,
+    "f1": 0.9032,
+    "roc_auc": 0.9778,
+    "brier": 0.0619,
+    "genuine_correct": 52,
+    "genuine_flagged_as_fake": 8,
+    "fake_missed": 4,
+    "fake_caught": 56
+  }
+}
