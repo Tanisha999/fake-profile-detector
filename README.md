@@ -79,10 +79,7 @@ The response has `prediction` (`fake` or `genuine`), `fake_score` (0 to 1) and
 - `python server_2/server_1.py` starts Flask's development server. Use a production
   WSGI server to deploy it.
 
-## Credits
 
-This is a rebuilt version of [minor_project](https://github.com/shalupatidar22/minor_project)
-by shalupatidar22.
 
 ## Data
 
